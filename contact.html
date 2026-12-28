@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMORTENTIA | Contact &amp; Enquiries</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="logo.img" alt="AMORTENTIA" class="logo-img">
+            <span>AMORTENTIA</span>
+        </a>
+        <nav id="mainNav" aria-label="Primary Navigation">
+            <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="collection.html" class="nav-link">Collection</a></li>
+                <li><a href="journal.html" class="nav-link">Journal</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button class="theme-btn" id="themeToggleBtn" type="button" aria-label="Toggle dark or light mode">🌙 Dark</button>
+            <button class="cart-btn" id="openCartBtn" type="button">Bag (<span id="cartCount">0</span>)</button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-banner">
+            <h1>Contact &amp; Enquiries</h1>
+            <p>Reach our fragrance specialists for order support, seasonal recommendations, or workshop bookings.</p>
+        </section>
+
+        <section class="section">
+            <div class="form-grid">
+                <div>
+                    <h2 style="font-size: 2rem; color: var(--rose-dark); margin-bottom: 1.25rem;">Send an Enquiry</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required minlength="2" placeholder="Your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="you@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+60 12 345 6789">
+                        </div>
+                        <div class="form-group">
+                            <label for="topic">Enquiry Topic *</label>
+                            <select id="topic" name="topic" required>
+                                <option value="">Select a topic</option>
+                                <option value="order">Order Support</option>
+                                <option value="recommendation">Fragrance Recommendation</option>
+                                <option value="workshop">Workshop Booking</option>
+                                <option value="wholesale">Wholesale / Corporate Gifts</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required minlength="10" placeholder="How can we assist you?"></textarea>
+                        </div>
+                        <button type="submit" class="btn-rose">Submit Enquiry</button>
+                        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+
+                <div>
+                    <h2 style="font-size: 2rem; color: var(--rose-dark); margin-bottom: 1.25rem;">Boutique Details</h2>
+                    <p style="margin-bottom: 0.75rem;"><strong>Email:</strong> potion@amortentiaandblanc.example</p>
+                    <p style="margin-bottom: 0.75rem;"><strong>Phone:</strong> +60 11 222 333</p>
+                    <p style="margin-bottom: 1.5rem;"><strong>Location:</strong> Viva City Megamall lv 1, Kuching, Sarawak</p>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr><th>Day</th><th>Opening Hours</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Monday – Friday</td><td>10:00 AM – 7:00 PM</td></tr>
+                                <tr><td>Saturday</td><td>10:00 AM – 6:00 PM</td></tr>
+                                <tr><td>Sunday</td><td>Closed</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4 class="logo" style="font-size: 1.2rem;">
+                    <img src="logo.img" alt="AMORTENTIA Logo" class="logo-img" style="width: 36px; height: 36px;">
+                    <span>AMORTENTIA</span>
+                </h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Fine seasonal fragrances for men and women.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About the Company</a></li>
+                    <li><a href="collection.html">Seasonal Collection</a></li>
+                    <li><a href="journal.html">Journal &amp; FAQ</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Client Care</h4>
+                <ul>
+                    <li>Email: potion@amortentia.example</li>
+                    <li>Phone: +60 82 555 0194</li>
+                    <li>Hours: Mon–Sat, 10:00 AM – 7:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 AMORTENTIA. All rights reserved.</div>
+    </footer>
+
+    <!-- Shared Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag">
+        <div class="cart-header">
+            <h2>Your Bag</h2>
+            <button class="close-cart" id="closeCartBtn" type="button" aria-label="Close bag">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>Total</span><span id="cartTotal">RM 0.00</span></div>
+            <button class="btn-rose" type="button" onclick="checkout()">Proceed to Checkout</button>
+        </div>
+    </aside>
+
+    <!-- Payment Successful Receipt Modal -->
+    <div class="receipt-overlay" id="receiptOverlay" role="dialog" aria-modal="true" aria-labelledby="receiptHeading">
+        <div class="receipt-card">
+            <div class="receipt-badge">&#10003; Payment Successful</div>
+            <h2 id="receiptHeading">Order Receipt</h2>
+            <div class="receipt-meta" id="receiptMeta"></div>
+            <div id="receiptItems"></div>
+            <div class="receipt-summary">
+                <div class="receipt-row"><span>Subtotal</span><span id="receiptSubtotal">RM 0.00</span></div>
+                <div class="receipt-row"><span>Shipping</span><span>Complimentary</span></div>
+                <div class="receipt-total-row"><span>Total Paid</span><span id="receiptTotal">RM 0.00</span></div>
+            </div>
+            <button class="btn-rose" type="button" onclick="closeReceipt()">Done</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
